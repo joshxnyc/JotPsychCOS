@@ -1,6 +1,6 @@
 # The human hour
 
-_Generated 2026-12-15 10:31 UTC · run 85_
+_Generated 2026-12-16 06:18 UTC · run 86_
 
 These are the only clinicians this cycle where a person beats a message.
 Each one hit the strongest class of signal **and** has a consenting peer
