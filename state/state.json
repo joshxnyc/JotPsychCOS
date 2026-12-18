@@ -1,7 +1,7 @@
 {
-  "run_count": 88,
+  "run_count": 89,
   "first_run": "2026-08-18T20:57:06.731188+00:00",
-  "last_run": "2026-12-17T18:12:03.982837+00:00",
+  "last_run": "2026-12-18T17:58:02.224182+00:00",
   "angles": {
     "denials": {
       "sent": 3,
@@ -21,7 +21,7 @@
     "time_back": {
       "sent": 0,
       "replied": 0,
-      "blocked": 105
+      "blocked": 108
     }
   },
   "notes": [],
